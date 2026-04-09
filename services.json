@@ -1,0 +1,24 @@
+[
+  {
+    "name": "orchestrator",
+    "url": "http://localhost:5050/health",
+    "restart_cmd": "cd ~/aion-brain && node orchestrator.js &",
+    "interval": 10000,
+    "max_retries": 3,
+    "status": "up",
+    "fail_count": 1,
+    "last_check": 1775737920455,
+    "healed_count": 0
+  },
+  {
+    "name": "test-service",
+    "url": "http://localhost:9999/health",
+    "restart_cmd": "true &",
+    "interval": 10000,
+    "max_retries": 3,
+    "status": "up",
+    "fail_count": 0,
+    "last_check": null,
+    "healed_count": 1
+  }
+]

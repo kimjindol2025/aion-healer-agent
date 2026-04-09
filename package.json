@@ -1,0 +1,17 @@
+{
+  "name": "aion-healer-agent",
+  "version": "1.0.0",
+  "description": "AION Phase 3 - Healer Guardian Agent (Auto-recovery)",
+  "main": "healer-agent.js",
+  "scripts": {
+    "start": "node healer-agent.js",
+    "test": "bash test-healer.sh"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
